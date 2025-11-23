@@ -1,0 +1,103 @@
+﻿@using FileUpload.Models
+@model List<Files>
+
+@{
+    Layout = "_Layout";
+    ViewBag.Title = "Upload File";
+    // var message = ViewBag.Message as string;
+    // var alertType = ViewBag.alertType as string;
+}
+
+<head>
+    <style>
+        .imgCard {
+            transition: transform .4s ease, box-shadow .2s ease;
+            /* box-shadow: rgba(0, 0, 0, 0.09) 0px 3px 12px; */
+        }
+
+        .imgCard:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+        }
+            
+
+    </style>
+</head>
+
+
+    <div class="container">
+        <div class="row justify-content-center align-items-center min-vh-100">
+            <div class="col-12 col-md-8 col-lg-6">
+                <div class="card shadow-sm">
+                    <div class="card-body p-4 p-md-5">
+                        <h2 class="card-title text-center mb-4">Upload File</h2>
+                    @if (TempData["Message"] != null)
+                    {
+                        <div class="alert alert-@TempData["alertType"] alert-dismissible fade show d-flex align-items-center justify-content-between flex-wrap"
+                             role="alert" id="alertBox"
+                             style="word-wrap: break-word; overflow-wrap: break-word;">
+
+                            <div class="me-2 flex-grow-1">
+                                @TempData["Message"]
+                            </div>
+
+                            <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                    }
+                        <form id="fileForm" method="post" enctype="multipart/form-data">
+                        <div class="mb-4">
+                            <label for="nameInput" class="form-label">Username:</label>
+                            <input class="form-control" type="text" id="nameInput" name="username" required>
+                        </div>
+                            <div class="mb-4">
+                                <label for="fileInput" class="form-label">Choose a file:</label>
+                                <input class="form-control" type="file" id="fileInput" name="fileName" required>
+                                <div class="form-text">Select a file to upload</div>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+                            </div><br />
+                            <div class="d-grid">
+                            <a href="#files" class="btn btn-secondary btn-lg">View</a>
+                            </div><br />
+                            <div class="d-grid">
+                                <button type="reset" class="btn btn-danger btn-lg">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<h2 class="text-center mb-4">All Files:-</h2>
+
+<div id="files" class="row justify-center align-center m-0">
+    @foreach (var files in Model)
+    {
+
+        <div class=" col-md-3 col-sm-6 mb-3 text-center">
+            <img src="~/Images/@files.username/@files.fileName" class="imgCard img-fluid rounded shadow-sm" alt="@files.fileName" />
+            <p class="mt-2 small text-muted">@files.fileName</p>
+            <p class=" small text-muted">@files.username</p>
+        </div>
+    }
+</div>
+
+
+<script>
+    // Reset Form
+    var form =document.getElementById('fileForm');
+    if (form){
+        form.reset();
+    }
+
+    setTimeout(function () {
+        var alertBox = document.getElementById('alertBox');
+        if (alertBox) {
+            var bsAlert = new bootstrap.Alert(alertBox);
+            bsAlert.close();
+        }
+    }, 3000);
+</script>

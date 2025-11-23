@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|c:\\disk-omar\\omar-works\\programming\\asp.net\\fileupload\\fileupload\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|solutionrelative:fileupload\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|c:\\disk-omar\\omar-works\\programming\\asp.net\\fileupload\\fileupload\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|solutionrelative:fileupload\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|c:\\disk-omar\\omar-works\\programming\\asp.net\\fileupload\\fileupload\\models\\files.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|solutionrelative:fileupload\\models\\files.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|c:\\disk-omar\\omar-works\\programming\\asp.net\\fileupload\\fileupload\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|solutionrelative:fileupload\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|c:\\disk-omar\\omar-works\\programming\\asp.net\\fileupload\\fileupload\\data\\mycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|solutionrelative:fileupload\\data\\mycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|c:\\disk-omar\\omar-works\\programming\\asp.net\\fileupload\\fileupload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|solutionrelative:fileupload\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|c:\\disk-omar\\omar-works\\programming\\asp.net\\fileupload\\fileupload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F495DD0-9AD0-4A4B-97B9-BA8EE36C0782}|FileUpload\\FileUpload.csproj|solutionrelative:fileupload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Files.cs",
+              "DocumentMoniker": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Models\\Files.cs",
+              "RelativeDocumentMoniker": "FileUpload\\Models\\Files.cs",
+              "ToolTip": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Models\\Files.cs",
+              "RelativeToolTip": "FileUpload\\Models\\Files.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T00:21:50.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyContext.cs",
+              "DocumentMoniker": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Data\\MyContext.cs",
+              "RelativeDocumentMoniker": "FileUpload\\Data\\MyContext.cs",
+              "ToolTip": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Data\\MyContext.cs",
+              "RelativeToolTip": "FileUpload\\Data\\MyContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T00:14:56.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\appsettings.json",
+              "RelativeDocumentMoniker": "FileUpload\\appsettings.json",
+              "ToolTip": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\appsettings.json",
+              "RelativeToolTip": "FileUpload\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T23:05:13.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FileUpload\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FileUpload\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T23:12:15.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FileUpload\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FileUpload\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T09:31:30.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FileUpload\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FileUpload\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T09:31:21.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Program.cs",
+              "RelativeDocumentMoniker": "FileUpload\\Program.cs",
+              "ToolTip": "C:\\Disk-Omar\\Omar-Works\\Programming\\ASP.NET\\FileUpload\\FileUpload\\Program.cs",
+              "RelativeToolTip": "FileUpload\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T09:29:27.775Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
